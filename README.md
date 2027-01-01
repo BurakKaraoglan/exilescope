@@ -2,7 +2,7 @@
 <h1 align="center">ExileScope</h1>
 <p align="center">A price check, stash value and farm guide companion for <b>Path of Exile 2</b>.</p>
 <p align="center"><a href="#english">English</a> · <a href="#türkçe">Türkçe</a></p>
-<p align="center"><a href="https://github.com/BurakKaraoglan/exilescope/releases/latest/download/ExileScope.exe"><b>⬇ Download ExileScope.exe / İndir</b></a></p>
+<p align="center"><a href="https://github.com/BurakKaraoglan/exilescope/raw/main/ExileScope.exe"><b>⬇ Download ExileScope.exe / İndir</b></a></p>
 
 <p align="center"><img src="img/demo.gif" width="820" alt="ExileScope demo"></p>
 

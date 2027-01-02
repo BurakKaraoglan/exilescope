@@ -21,6 +21,8 @@
 | **Ctrl + wheel** | Flips through your stash tabs. |
 
 - **Farm page:** what to buy, how to run it and the measured div per hour. Each tablet has a regex to find the ones you already own.
+- **Atlas page:** 19 ready atlas trees with every node, the options to pick and the Master. Each farm shows its own tree too.
+- **Currency choice** on the price card: Div, Chaos, Exalted or all listings.
 - **poe.ninja rates** refresh every 5 minutes.
 - **English and Turkish.** Switch it in Settings.
 - All hotkeys can be changed and only work while the game is in front.
@@ -58,6 +60,8 @@ It looks for a new version here once an hour and installs it while you are not u
 | **Ctrl + tekerlek** | Stash sekmeleri arasında gezdirir. |
 
 - **Farm sayfası:** ne alacağın, nasıl yapacağın ve ölçülmüş saatlik div. Her tabletin, elindekileri bulduran bir regex'i var.
+- **Atlas sayfası:** 19 hazır atlas ağacı; bütün node'ları, seçilecek seçenekler ve Master ile. Her farmın altında kendi ağacı da var.
+- **Para seçimi:** fiyat kartında Div, Chaos, Exalted ya da bütün ilanlar.
 - **poe.ninja kurları** 5 dakikada bir yenilenir.
 - **Türkçe ve İngilizce.** Ayarlar'dan değiştirirsin.
 - Bütün tuşlar değiştirilebilir, sadece oyun öndeyken çalışır.
@@ -82,5 +86,5 @@ Saatte bir buradan yeni sürüme bakar, sen kullanmıyorken kurar. Her güncelle
 
 ---
 
-<sub>Prices: the official trade site and <a href="https://poe.ninja">poe.ninja</a>. Farm measurements: <a href="https://farmofexile.com">Farm of Exile</a>, linked from each farm in the program.<br>
+<sub>Prices: the official trade site and <a href="https://poe.ninja">poe.ninja</a>. Farm measurements: <a href="https://farmofexile.com">Farm of Exile</a>, linked from each farm in the program. Atlas trees: the players named on each tree, via <a href="https://exilesbase.com">Exiles Base</a>.<br>
 ExileScope is a fan-made tool. It is not affiliated with or endorsed by Grinding Gear Games. / Hayran yapımıdır, Grinding Gear Games ile bağlantısı yoktur.</sub>
